@@ -1,7 +1,46 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "tag": "Filings",
+      "court": false,
+      "title": "Nvidia claims reusing a prompt's cached tokens matched by hash, in an application filed two months after its own launch post described a router that hashes requests",
+      "cite": "United States Patent Application Publication No. 2026/0368481 A1, \"Neural Network Inferencing with Token Reuse,\" Application No. 19/212,512, filed May 19, 2025, NVIDIA Corporation, published November 19, 2026; NVIDIA Technical Blog, \"NVIDIA Dynamo, A Low-Latency Distributed Inference Framework for Scaling Reasoning AI Models,\" March 18, 2025; NVIDIA, \"NVIDIA Dynamo Open-Source Library Accelerates and Scales AI Reasoning Models,\" press release, March 18, 2025",
+      "summary": "Claim 1 recites a processor with circuits that cause one or more large language models to perform inferencing for a prompt using previously used tokens identified for reuse \"based on a hash-based representation of the prompt and a hash-based representation of the one or more tokens.\" Claims 2 to 5 add routing: claim 2 selects a processing device that has access to the previously used tokens, claim 3 weighs that device's capacity to store new tokens, claim 4 selects by comparing the hash of the prompt with the hash of the stored tokens, and claim 5 prefers the device with more tokens to reuse. Claim 6 covers requests from an agent application, and claim 7 reuses the tokens in the prefill phase. The Open Data Portal record lists no provisional, parent or foreign priority claim, so the effective filing date is May 19, 2025, and the application is docketed and waiting for examination. On March 18, 2025, two months before that date, Nvidia's own blog post introducing Dynamo said its Smart Router \"hashes incoming requests\" and \"computes an overlap score between incoming requests and the KV cache blocks\" already active across the memory of the GPUs in the cluster, then routes each request to the most suitable worker.",
+      "takeaway": "My read is that the March post is the closest prior art I found. Its routing description matches claims 2, 4 and 5 most closely, and because claim 1 is broader, whatever the post discloses about hashing and reuse counts against claim 1 too. In the United States the post falls inside the one-year grace period, but 35 U.S.C. 102(b)(1)(A) removes it as prior art only if the subject matter it discloses was the inventors' own, or was obtained from them, which the applicant would ordinarily show by a declaration under 37 C.F.R. 1.130 if the examiner relies on the post in a rejection. In Europe the post is ordinary prior art for any counterpart, because the European Patent Convention has no general grace period. Compare last week's OpenAI filings, where the provisional went in the day before the announcement. If your engineering team publishes technical posts at launch, consider having an application on file before the post goes up; as this one shows, a post written to explain how a system works can be specific prior art against it.",
+      "topics": [
+        "filings",
+        "prior-art"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "PTAB",
+      "court": false,
+      "title": "A year after Ex parte Desjardins, the Board reversed about a third of eligibility rejections of AI claims, but the quarterly rate has fallen by about half from its peak",
+      "cite": "Clint Mehall, \"One Year After Ex parte Desjardins at the PTAB: Did Squires' Power Move Have Any Impact?\", IPWatchdog, November 29, 2026 (analysis of Patent Trial and Appeal Board ex parte appeal decisions from the USPTO Open Data Portal, October 18, 2025 to October 18, 2026, compared with the preceding year); Ex parte Desjardins, Appeals Review Panel decision (Sept. 26, 2025); Memorandum, \"Advance notice of change to the MPEP in light of Ex Parte Desjardins\" (Dec. 5, 2025)",
+      "summary": "An analysis published on IPWatchdog on November 29 counts the Board's decisions on eligibility rejections of artificial intelligence claims in the year after the Appeals Review Panel's decision in Ex parte Desjardins. The Board reversed 98 of 309 such rejections, 91 in full and 7 in part, about 31.7 percent, against 29 of 240, about 12.1 percent, in the year before; for eligibility rejections of other claims the rate rose only from 13.3 to 16.5 percent. Reversals resting on step 2A, prong two (whether the claim integrates the idea into a practical application) rose from 41 to 69 percent of the artificial intelligence reversals, and 52 of the 98 cited Desjardins. By quarter, the reversal rate peaked at 42.0 percent in the last quarter of 2025, fell to 36.0 and then 21.5 percent, and held at 21.8 percent in the third quarter of 2026. The figures are the author's, not a USPTO release.",
+      "takeaway": "The year-long figure overstates today's odds. A client deciding whether to appeal an eligibility rejection of an artificial intelligence claim now should hear something closer to one in five than one in three. Over the year, the increase came almost entirely from claims that improve how a model trains or operates (6 reversals to 44, per the article), which is where step 2A, prong two did the work. The author offers two possible reasons for the decline, neither shown by the data: examiners may have learned to write answers that engage with Desjardins, or panels may be reading it more narrowly. When the claim does recite a concrete improvement to training or inference, I would argue Desjardins in the response first, since the Office wrote it into MPEP 2106 on December 5, 2025, and keep the appeal for the cases where the examiner will not engage with it.",
+      "topics": [
+        "eligibility",
+        "costs"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "USPTO",
+      "court": false,
+      "title": "From December 4, the USPTO's Patent Public Search requires a signed-in USPTO.gov account",
+      "cite": "USPTO, news update, \"Patent Public Search to require registration for access beginning Dec. 4, 2026,\" November 23, 2026",
+      "summary": "The USPTO announced on November 23 that, beginning December 4, 2026, using Patent Public Search will require a USPTO.gov account, with existing users signing in through MyUSPTO. The Office describes the change as \"part of an agencywide initiative to further enhance protections of publicly available federal data.\"",
+      "takeaway": "Nothing about what can be searched changes, but every query will now run under a registered account. The practical step is to make sure everyone who uses Patent Public Search, including paralegals and any shared or scripted access, has a USPTO.gov account before December 4. The notice does not say what the Office keeps about searches; if that matters for searches on unreleased products, ask before assuming either way.",
+      "topics": [
+        "prior-art",
+        "program"
+      ]
+    },
     {
       "date": "2026-11-23",
       "tag": "Filings",

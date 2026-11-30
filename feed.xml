@@ -6,7 +6,7 @@
   <atom:link href="https://burbagelaw.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Developments in United States, European and Asian patent law affecting artificial intelligence and software inventions, each with what it changes for a company holding or seeking patents.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 23 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
     <title>After SoftBank Group, Ericsson and TD Bank rose fastest among the top 25 AI patent applicants, and most of their new publications trace to filings made years ago</title>
@@ -241,6 +241,42 @@ Across the eight companies, AI-related applications whose titles name an agent o
 Many of these filings are not in G06N at all. They are classified under natural language processing (G06F 40), computer vision (G06V) or speech (G10L) instead. Across the seven companies with at least 20 AI-related publications, G06N missed 419 of 949, or 44%. The gap runs from 37% for Alphabet to 71% for Meta and 77% for Apple.
 
 A landscape, freedom-to-operate or competitor-monitoring search that relies on G06N alone will miss a large share of the relevant art, and for some companies most of it. Add G06F 40, G06V and G10L, and search titles and claims for model and agent terms.</description>
+  </item>
+  <item>
+    <title>Nvidia claims reusing a prompt's cached tokens matched by hash, in an application filed two months after its own launch post described a router that hashes requests</title>
+    <link>https://burbagelaw.com/entries/2026-11-30-nvidia-claims-reusing-prompt-s-cached-tokens-matched.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-11-30-nvidia-claims-reusing-prompt-s-cached-tokens-matched.html</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Filings</category>
+    <description>Claim 1 recites a processor with circuits that cause one or more large language models to perform inferencing for a prompt using previously used tokens identified for reuse "based on a hash-based representation of the prompt and a hash-based representation of the one or more tokens." Claims 2 to 5 add routing: claim 2 selects a processing device that has access to the previously used tokens, claim 3 weighs that device's capacity to store new tokens, claim 4 selects by comparing the hash of the prompt with the hash of the stored tokens, and claim 5 prefers the device with more tokens to reuse. Claim 6 covers requests from an agent application, and claim 7 reuses the tokens in the prefill phase. The Open Data Portal record lists no provisional, parent or foreign priority claim, so the effective filing date is May 19, 2025, and the application is docketed and waiting for examination. On March 18, 2025, two months before that date, Nvidia's own blog post introducing Dynamo said its Smart Router "hashes incoming requests" and "computes an overlap score between incoming requests and the KV cache blocks" already active across the memory of the GPUs in the cluster, then routes each request to the most suitable worker.
+
+What it changes: My read is that the March post is the closest prior art I found. Its routing description matches claims 2, 4 and 5 most closely, and because claim 1 is broader, whatever the post discloses about hashing and reuse counts against claim 1 too. In the United States the post falls inside the one-year grace period, but 35 U.S.C. 102(b)(1)(A) removes it as prior art only if the subject matter it discloses was the inventors' own, or was obtained from them, which the applicant would ordinarily show by a declaration under 37 C.F.R. 1.130 if the examiner relies on the post in a rejection. In Europe the post is ordinary prior art for any counterpart, because the European Patent Convention has no general grace period. Compare last week's OpenAI filings, where the provisional went in the day before the announcement. If your engineering team publishes technical posts at launch, consider having an application on file before the post goes up; as this one shows, a post written to explain how a system works can be specific prior art against it.
+
+United States Patent Application Publication No. 2026/0368481 A1, "Neural Network Inferencing with Token Reuse," Application No. 19/212,512, filed May 19, 2025, NVIDIA Corporation, published November 19, 2026; NVIDIA Technical Blog, "NVIDIA Dynamo, A Low-Latency Distributed Inference Framework for Scaling Reasoning AI Models," March 18, 2025; NVIDIA, "NVIDIA Dynamo Open-Source Library Accelerates and Scales AI Reasoning Models," press release, March 18, 2025</description>
+  </item>
+  <item>
+    <title>A year after Ex parte Desjardins, the Board reversed about a third of eligibility rejections of AI claims, but the quarterly rate has fallen by about half from its peak</title>
+    <link>https://burbagelaw.com/entries/2026-11-30-year-after-ex-parte-desjardins-board-reversed-about.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-11-30-year-after-ex-parte-desjardins-board-reversed-about.html</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>PTAB</category>
+    <description>An analysis published on IPWatchdog on November 29 counts the Board's decisions on eligibility rejections of artificial intelligence claims in the year after the Appeals Review Panel's decision in Ex parte Desjardins. The Board reversed 98 of 309 such rejections, 91 in full and 7 in part, about 31.7 percent, against 29 of 240, about 12.1 percent, in the year before; for eligibility rejections of other claims the rate rose only from 13.3 to 16.5 percent. Reversals resting on step 2A, prong two (whether the claim integrates the idea into a practical application) rose from 41 to 69 percent of the artificial intelligence reversals, and 52 of the 98 cited Desjardins. By quarter, the reversal rate peaked at 42.0 percent in the last quarter of 2025, fell to 36.0 and then 21.5 percent, and held at 21.8 percent in the third quarter of 2026. The figures are the author's, not a USPTO release.
+
+What it changes: The year-long figure overstates today's odds. A client deciding whether to appeal an eligibility rejection of an artificial intelligence claim now should hear something closer to one in five than one in three. Over the year, the increase came almost entirely from claims that improve how a model trains or operates (6 reversals to 44, per the article), which is where step 2A, prong two did the work. The author offers two possible reasons for the decline, neither shown by the data: examiners may have learned to write answers that engage with Desjardins, or panels may be reading it more narrowly. When the claim does recite a concrete improvement to training or inference, I would argue Desjardins in the response first, since the Office wrote it into MPEP 2106 on December 5, 2025, and keep the appeal for the cases where the examiner will not engage with it.
+
+Clint Mehall, "One Year After Ex parte Desjardins at the PTAB: Did Squires' Power Move Have Any Impact?", IPWatchdog, November 29, 2026 (analysis of Patent Trial and Appeal Board ex parte appeal decisions from the USPTO Open Data Portal, October 18, 2025 to October 18, 2026, compared with the preceding year); Ex parte Desjardins, Appeals Review Panel decision (Sept. 26, 2025); Memorandum, "Advance notice of change to the MPEP in light of Ex Parte Desjardins" (Dec. 5, 2025)</description>
+  </item>
+  <item>
+    <title>From December 4, the USPTO's Patent Public Search requires a signed-in USPTO.gov account</title>
+    <link>https://burbagelaw.com/entries/2026-11-30-december-4-uspto-s-patent-public-search-requires-sig.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-11-30-december-4-uspto-s-patent-public-search-requires-sig.html</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <category>USPTO</category>
+    <description>The USPTO announced on November 23 that, beginning December 4, 2026, using Patent Public Search will require a USPTO.gov account, with existing users signing in through MyUSPTO. The Office describes the change as "part of an agencywide initiative to further enhance protections of publicly available federal data."
+
+What it changes: Nothing about what can be searched changes, but every query will now run under a registered account. The practical step is to make sure everyone who uses Patent Public Search, including paralegals and any shared or scripted access, has a USPTO.gov account before December 4. The notice does not say what the Office keeps about searches; if that matters for searches on unreleased products, ask before assuming either way.
+
+USPTO, news update, "Patent Public Search to require registration for access beginning Dec. 4, 2026," November 23, 2026</description>
   </item>
   <item>
     <title>OpenAI filed a provisional application the day before it announced Codex, then six applications on the agent within five months</title>
@@ -805,42 +841,6 @@ The Trustees of Columbia University in the City of New York v. Gen Digital Inc.,
 What it changes: Institution of an inter partes review now depends partly on the parties' factories, and for software and artificial intelligence patents the memorandum answers the threshold question of what the product is: for a method of operating a computer, it is the computer. A company sued on a software patent should establish, before discretionary briefing opens, where the servers, accelerators and devices that run the accused method are made and assembled, because that record now goes to the Director alongside the merits. A startup sued on a patent should identify itself as a small business in its petition with the evidence the memorandum names, since the third factor exists for petitioners in exactly that position. A patent owner whose technology is practiced by a domestic manufacturer, directly or under license, should put that fact in the record early. None of this changes the merits standard, but it changes what a defendant needs in hand in the first weeks after a complaint is served.
 
 Memorandum, "Additional Discretionary Institution Considerations—U.S. Manufacturing and Small Business Use of AIA Proceedings" (Mar. 11, 2026), from John A. Squires, Under Secretary of Commerce for Intellectual Property and Director of the United States Patent and Trademark Office, to all PTAB users</description>
-  </item>
-  <item>
-    <title>Japan's Supreme Court refuses the DABUS appeal, leaving a natural person as the only possible inventor</title>
-    <link>https://burbagelaw.com/entries/2026-03-04-japan-s-supreme-court-refuses-dabus-appeal-leaving-n.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-03-04-japan-s-supreme-court-refuses-dabus-appeal-leaving-n.html</guid>
-    <pubDate>Wed, 04 Mar 2026 12:00:00 +0000</pubDate>
-    <category>Japan</category>
-    <description>Japan's Supreme Court, Second Petty Bench, with Justice Kazumi Okamura presiding, decided on March 4, 2026 not to accept Stephen Thaler's appeal in the DABUS case, without giving reasons. Japanese Patent Application No. 2020-543051 entered the national phase from International Application PCT/IB2019/057809, which named the artificial intelligence system DABUS as inventor. When the applicant did not amend the national document to name a natural person, as Article 184-5 of the Patent Act requires, the Commissioner of the Japan Patent Office dismissed the application, and the Tokyo District Court upheld the dismissal on May 16, 2024. The Intellectual Property High Court affirmed on January 30, 2025. Reading the grant provision of Article 29(1) with the employee-invention provision of Article 35 and the requirements of Articles 36 and 66 that the inventor's name be stated and published, it held that the Patent Act "presupposes that the inventor is a natural person," so that no patent may be granted under the current statute for an invention made by artificial intelligence. It held that the inventor's name "is the mandatory information to be stated in a national document," that the Agreement on Trade-Related Aspects of Intellectual Property Rights imposes no obligation to protect such inventions, and that whether to grant them patents "is an issue that requires a discussion for legislation."
-
-What it changes: Japan now stands with the United States, the United Kingdom, Germany and Australia, whose courts of last resort have each left in place or imposed a natural-person requirement for inventors, and the Japanese courts have said that any change belongs to the legislature. The practical point in Japan is procedural. The inventor's name is a required entry in the domestic document filed at national phase entry, a defective entry draws a correction order, and an applicant who will not name a human loses the application without examination. For a portfolio that enters Japan from international applications, confirm before the thirty-month national phase deadline that every inventor designation names the people who made the claimed invention, and settle any internal dispute about whether a model rather than an engineer produced a claimed feature before entry, not after a correction order arrives. The Supreme Court gave no reasons, so the High Court's judgment is the authority to cite.
-
-Supreme Court of Japan, Second Petty Bench (Okamura, J., presiding), decision of March 4, 2026 declining to accept the appeal in the DABUS case, leaving in place Intellectual Property High Court (Second Division), judgment of January 30, 2025, 2024 (Gyo-Ko) 10006 (Shimizu, presiding), affirming Tokyo District Court, 2023 (Gyo-U) 5001 (May 16, 2024)</description>
-  </item>
-  <item>
-    <title>Supreme Court leaves in place the rule that a work generated by a machine alone has no author</title>
-    <link>https://burbagelaw.com/entries/2026-03-02-supreme-court-leaves-place-rule-work-generated-machi.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-03-02-supreme-court-leaves-place-rule-work-generated-machi.html</guid>
-    <pubDate>Mon, 02 Mar 2026 12:00:00 +0000</pubDate>
-    <category>Supreme Court</category>
-    <description>The Supreme Court denied Stephen Thaler's petition for a writ of certiorari, which asked whether works "outputted by" an artificial intelligence system "without a direct, traditional authorial contribution by a natural person can be copyrighted." The work was a two-dimensional image, "A Recent Entrance to Paradise," which Thaler's registration application attributed to his generative system, the Creativity Machine, and described as "[c]reated autonomously by machine." The Copyright Office refused registration because no human created the work, and the District of Columbia Circuit affirmed on March 18, 2025, holding that the Copyright Act requires a human author. The petition, filed October 9, 2025 with Ryan Abbott as counsel of record, also argued that Thaler owned the output as the system's owner and employer. The government waived a response, the Court requested one, and the Solicitor General's brief in opposition, filed January 23, 2026, argued that the case "does not implicate questions about the nature or extent of the human contribution" needed to register works made with artificial intelligence, because Thaler had disavowed any creative control, and that no court of appeals had reached his result. Amicus briefs were filed by Professors Shlomit Yanisky-Ravid, Lawrence Lessig and others and by Phyllis Schlafly Eagles. The petition was distributed for the conference of February 27, 2026 and denied on March 2, 2026.
-
-What it changes: Human authorship is now as settled for copyright as the natural-person rule has been for inventorship since the Court declined the DABUS patent case in 2023, and the two regimes run in parallel: a machine can be neither author nor inventor, and the open question in both is how much a human must contribute. For a company whose code, documentation, designs or model outputs are increasingly generated by models, copyright will not protect the portions no human authored, so functionality worth protecting has to be claimed in a patent or held as a trade secret. Build one contribution record that serves both regimes: for each asset, which person framed the problem, chose and edited the outputs and made the decisions the claims or the registration rest on. The government's brief expressly set aside works made with the assistance of artificial intelligence, so registrations that disclose and disclaim machine-generated material remain available.
-
-Thaler v. Perlmutter, No. 25-449 (U.S. Mar. 2, 2026) (petition for a writ of certiorari denied), leaving in place Thaler v. Perlmutter, No. 23-5233 (D.C. Cir. Mar. 18, 2025) (Millett, J., joined by Wilkins, J., and Rogers, S.J.), rehearing denied May 12, 2025</description>
-  </item>
-  <item>
-    <title>Applying a known machine learning technique to a new field is still abstract</title>
-    <link>https://burbagelaw.com/entries/2026-02-24-applying-known-machine-learning-technique-new-field.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-02-24-applying-known-machine-learning-technique-new-field.html</guid>
-    <pubDate>Tue, 24 Feb 2026 12:00:00 +0000</pubDate>
-    <category>Fed. Cir.</category>
-    <description>The patent claimed a method of processing natural language input using case-based reasoning, a machine learning technique that resolves ambiguity by drawing on stored historical examples in a metadata database. The Federal Circuit affirmed ineligibility, holding that generic use of artificial intelligence without other parameters is abstract, and that a conventional application of case-based reasoning, even to a novel environment, does not become eligible because the environment is new. The specification's own description of the database elements as well known in the art was used against the patentee at step two.
-
-What it changes: Background sections that concede prior-art status get quoted back at step two. Describe what is conventional at the level of generality the claims do not depend on, and reserve the detailed description for the parts of the system that are actually new.
-
-Rensselaer Polytechnic Institute v. Amazon.com, Inc., No. 24-1725 (Fed. Cir. Feb. 24, 2026) (Dyk, J.); U.S. Pat. No. 7,177,798</description>
   </item>
 </channel>
 </rss>
