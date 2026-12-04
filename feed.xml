@@ -9,6 +9,38 @@
   <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
+    <title>“Agent” titles more than doubled at eight big AI filers, and part of their apparent shift toward neural-network classes is codes added after publication</title>
+    <link>https://burbagelaw.com/data/2026-12-04-agent-titles-double-class-codes-added.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-04-agent-titles-double-class-codes-added.html</guid>
+    <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Data</category>
+    <description>AI-related published U.S. applications of eight large AI companies, by title term and technology class, for the 13 weekly publication dates from September 10 to December 3, 2026, compared with the same weeks of 2025.
+
+The eight companies tracked in this series published 1,188 AI-related U.S. applications in the 13 weeks ending December 3, 2026, up 51% from 785 in the same weeks of 2025. All their publications rose 32%, from 2,196 to 2,908.
+
+Titles show where the growth is. Applications with “agent” or “agentic” in the title went from 29 to 61, and “generative” titles from 66 to 116. Titles that say “language model” or “LLM” were essentially flat: 65 then, 66 now.
+
+The technology classes appear to show a shift as well, and it needs a caution. As the records stand today, the neural-network class G06N 3 appears on 42% of the eight companies’ AI-related publications, up from 35%. But the USPTO’s records for 2026 publications gained G06N codes in the weeks after they were published, and the 2025 records did not carry the same number. Part of the apparent shift is in the coding, not in the filings.
+
+In October, edition 3 of this series counted 47 agent titles and traced almost all of them to priority dates in February, March and April 2025. This window overlaps that one by seven weeks, so 35 of today’s 61 were already in that count. The other 26 published between October 29 and December 3. Eighteen of them have earliest priority dates from April through June 2025, twelve of those in May. The other eight claim earlier applications filed between 2018 and 2024.
+
+My reading is that the same 18-month clock explains most of them. The USPTO publishes an application about 18 months after its earliest priority date (35 U.S.C. 122(b)), and the median gap for the 61 is 18.1 months. Of the 61, 51 have priority dates from March through June 2025. The companies kept filing on agents through the spring of 2025, and the filings are surfacing in order. Microsoft has 24 of the 61, Alphabet 20 and Nvidia 10.
+
+One batch does affect the comparison, in the other direction: seven of 2025’s 29 were Anthropic applications published the same week. Without them, the count went from 22 to 61.
+
+A seven-point jump in the neural-network share, and a rise in the knowledge-based class G06N 5 from 69 to 157 publications, deserved a check. The check found that the 2026 records carry far more G06N codes than the 2025 records. Among AI-related publications with any G06N code, the average is 6.2 codes in 2026 and 3.5 in 2025. In 2026, 142 publications carry ten or more G06N codes; in 2025, 20 do.
+
+The extra codes arrived after publication. This series saves every pull. The 590 applications of these companies published on October 8, 15 and 22 carried 470 G06N codes when retrieved on October 23 and carry 1,030 today. The 395 published on November 5 and 12 went from 302 to 569 between November 20 and today. Over the same two weeks, only 3 of 1,842 records from the 2025 window changed their G06N codes. For the September weeks, this series’ first saved pulls already held about today’s codes, so when those arrived is not known. Two published applications were checked against FreePatentsOnline, which shows the classes printed at publication. OpenAI’s US 2026/0310938, published October 8, lists one G06N code there; the USPTO record now lists 16. OpenAI’s US 2026/0350367, published November 5, lists two; the record now lists 19.
+
+The three newest weeks, November 19 to December 3, have not yet gained the extra codes and look like 2025. In those weeks the neural-network class appears on 32% of AI-related publications (97 of 305), below the 35% for 2025 as a whole. Counting each 2026 record’s codes as this series first saved them, usually within a few weeks of publication, still gives a neural-network share of 38%, against 35% for 2025. So some of the rise may be real. I found no USPTO statement explaining the added codes, so the cause is unknown. Either way, a year-over-year count by CPC class this year compares records coded two different ways.
+
+I would not read this year’s rise in neural-network or knowledge-based class counts, as the records now stand, as a measure of what these companies file. That includes counts in vendor reports built on current USPTO classification data. The titles are the steadier measure here, and they show agents and generative models growing while plain language-model applications hold flat.
+
+If you are drafting or prosecuting applications on AI agents, expect these companies’ applications filed in the spring of 2025, and published this year, to come up as references. A published application naming another inventor is prior art as of its effective filing date, which can be the date of a provisional or foreign application it is entitled to claim, for whatever that earlier application describes (35 U.S.C. 102(a)(2) and 102(d)). Most of the 26 new agent publications reach back to April through June 2025, and eight reach back further, to earlier applications.
+
+When performing a search, search by class, not by keywords alone. For applications published in the last few weeks, also search their titles and text, because a recent publication may not yet carry the G06N codes its record will show later.</description>
+  </item>
+  <item>
     <title>After SoftBank Group, Ericsson and TD Bank rose fastest among the top 25 AI patent applicants, and most of their new publications trace to filings made years ago</title>
     <link>https://burbagelaw.com/data/2026-11-27-ericsson-td-bank-ai-publications.html</link>
     <guid isPermaLink="true">https://burbagelaw.com/data/2026-11-27-ericsson-td-bank-ai-publications.html</guid>
