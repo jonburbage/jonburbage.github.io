@@ -1,7 +1,33 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-07",
+      "tag": "Filings",
+      "court": false,
+      "title": "Anthropic and OpenAI each filed a continuation on a patent family acquired from a startup, and Anthropic's new claim needs two training stages where its patent listed eight datasets",
+      "cite": "United States Patent Application Publication No. 2026/0387463 A1, Anthropic, PBC, \"Training Data for Training Artificial Intelligence Agents to Automate Multimodal Software Usage,\" Application No. 19/546,217, filed February 20, 2026, published December 3, 2026, a continuation of Application No. 18/909,470, filed October 8, 2024, now United States Patent No. 12,585,862 (issued March 24, 2026); United States Patent Application Publication No. 2026/0387713 A1, OpenAI OpCo, LLC, \"Analog System Using Equilibrium Propagation for Learning,\" Application No. 19/773,759, filed August 12, 2026, published December 3, 2026, a continuation of Application No. 16/892,037, filed June 3, 2020, now United States Patent No. 12,749,002 (issued September 29, 2026); assignment records of the United States Patent and Trademark Office for each application",
+      "summary": "Anthropic's application claims training a multimodal language model in two stages, first on general image and text data for vision-language tasks at the level of a website, an interface element or an action, then on image and text data about operating one software tool, and building from that model an agent that turns a plain-language request into a sequence of commands executed on a user interface. It continues a patent issued on March 24, 2026, whose claim 1 required training a vision language model on eight named datasets, from documents with interleaved images and PDF files to images of the agent's own trajectories, and an agent that acts on a screenshot and repeats on each new one until the task is done. The family began at Adept AI Labs, earlier named Persimmon AI Labs; the Office's assignment records include an assignment of the parent application from Adept AI Labs to Anthropic, recorded April 9, 2025. OpenAI's publication is the same move in hardware: an analog circuit that learns by equilibrium propagation, claiming a 2019 provisional application. The inventor Jack David Kendall's assignment of the parent application to Rain Neuromorphics was recorded in July 2020, and Rain Neuromorphics' assignment to OpenAI on October 23, 2025. In both families the continuation was filed a few weeks before the parent patent issued.",
+      "takeaway": "As I read claim 1 of the patent, an accused agent infringes only if it was trained on all eight datasets, and training happens out of sight, so the claim is hard to use against anyone. My read is that the continuation is Anthropic's attempt to fix that, and I think the two-stage claim will be harder to allow than the eight-dataset claim was, since training a general model first and then specializing it on one task describes a common way these models are built. For anyone acquiring a startup's portfolio, both files show what copendency buys: because a continuation was on file before the parent issued, each new owner can still seek new claims, supported by the original disclosure, with the original filing date. Once the last application in a family issues without one, that ordinary route closes.",
+      "topics": [
+        "filings",
+        "program"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "tag": "In-House",
+      "court": false,
+      "title": "When buying a startup's patent applications, three things in the file decide what the buyer receives: copendency, recordation and the next fee",
+      "cite": "Practice note, Burbage Law, PC, December 7, 2026; 35 U.S.C. \u00a7\u00a7 120 and 261; 37 C.F.R. \u00a7 1.27(a)(2) and (g)",
+      "summary": "Diligence on an artificial intelligence startup's patents usually centers on what the claims cover, but three things in the file decide what the buyer actually receives. Under 35 U.S.C. \u00a7 120, a continuation keeps the earlier filing date only if it is filed before the earlier application is patented or abandoned, so an application whose issue fee is paid may be a few weeks from closing off its family. Under 35 U.S.C. \u00a7 261, an assignment is void against a later purchaser for value without notice unless it is recorded in the Office within three months of its date or before that later purchase. Under 37 C.F.R. \u00a7 1.27, a small business loses small entity status once it has assigned, licensed or conveyed rights in the invention, or is obliged to, to an entity that does not qualify, and the change must be notified before or when the next issue fee or maintenance fee is paid.",
+      "takeaway": "Before signing, I would ask for a list of each pending application with its status, whether an issue fee has been paid, and whether a continuation is on file, and where a continuation is needed I would make filing it by the seller a condition of closing. I would record the assignment at closing rather than leaving it for later. If the buyer is not itself a small entity, I would file the notice of loss of small entity status and pay the next issue fee or maintenance fee at the undiscounted rate, along with every fee on a continuation the buyer files. In the Rain Neuromorphics application now owned by OpenAI, the file records the entity status set to undiscounted on August 4, 2026, the day the issue fee payment was received.",
+      "topics": [
+        "program",
+        "costs"
+      ]
+    },
     {
       "date": "2026-11-30",
       "tag": "Filings",
