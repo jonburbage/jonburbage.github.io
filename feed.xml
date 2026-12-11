@@ -9,6 +9,36 @@
   <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
+    <title>Most of Apple’s patent applications published this week trace to filings on the Friday and Sunday before its 2025 developer conference keynote</title>
+    <link>https://burbagelaw.com/data/2026-12-11-apple-files-before-its-keynote.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-11-apple-files-before-its-keynote.html</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Data</category>
+    <description>AI-related U.S. applications that eight large AI companies published on December 10, 2026, compared with the same week of 2025, and the filing dates behind Apple’s 117 publications that week.
+
+On Thursday, December 10, 2026, the eight companies tracked in this series published 93 AI-related U.S. applications, up from 64 on the matching Thursday of 2025. Over the last 13 weeks their weekly count ran from 61 to 124, so this was an ordinary week.
+
+Apple’s week was not ordinary. Apple published 117 U.S. applications, AI-related or not, and 74 of them, 63%, trace to filings made on two days: Friday, June 6, 2025 and Sunday, June 8, 2025. Apple’s Worldwide Developers Conference keynote was the next day, Monday, June 9. A year earlier the pattern was the same. Of the 146 Apple applications published on December 11, 2025, 97 trace to Friday, June 7 and Sunday, June 9, 2024, the two days before the June 10, 2024 keynote. This week, 14 of Apple’s 17 AI-related publications come from the two days before the 2025 keynote.
+
+Alphabet had 27 of the 93 AI-related publications, Nvidia 22, Microsoft 20, Apple 17, Meta 5, OpenAI 1 and Amazon 1. Anthropic had none. Nearly half are new filings on the usual schedule: 46 of the 93 have an earliest filing date in June 2025, which is why they publish now. The USPTO publishes an application promptly after 18 months from its earliest filing date (35 U.S.C. 122(b)).
+
+Thirty-five continue or divide earlier U.S. applications, and for 32 of them the earlier application has issued as a patent. Those 35 are 38% of the 93, close to the 40% that edition 4 of this series measured over 13 weeks from August to October. The matching week of 2025 had 10 continuations among 64 publications, but one week is too small a sample to call that a change.
+
+Software agents appear again, as they have through this series. Alphabet published “Communication stopping in multi-agent systems” (US 2026/0397796) and “Agent obtaining inference record information of other agents from a repository to process a query using a machine-learned model” (US 2026/0397526). Amazon’s one AI-related publication is “Dynamic workflow determination for AI agent-assisted operations” (US 2026/0397960), and Nvidia published “Log analysis and monitoring using agentic AI” (US 2026/0397269). Microsoft’s “Detecting hallucination in a language model” (US 2026/0397748) continues an application filed in June 2023. OpenAI’s single AI-related publication is a “Content-based foveated image capture system” (US 2026/0400285). Apple’s include three applications filed on June 6, 2025 on a “bonded neural network” (one is US 2026/0397801) and “High-performance machine learning (ML) workflows on graphics processing unit (GPU) hardware” (US 2026/0398305).
+
+When nearly half of a company’s publications in a week trace to one filing date, this series checks the figure before reporting it. Each of the 117 application numbers appears once. The 18-month clock explains why Apple’s June 2025 filings publish this week, but not why they sit on two days. In five neighboring Apple publication weeks checked, three in late 2026 and two in December 2025, the two busiest filing dates held 16% to 40% of the week, against 63% and 66% in the two keynote weeks. Two of the December 2025 publications were opened on Google Patents, which shows the same June 7 and June 9, 2024 priority dates. Justia and FreePatentsOnline show the title, applicant, publication date and June 5, 2026 U.S. filing date for one of this week’s, US 2026/0398305.
+
+The records show how it was done. Of the 74, 69 claim a provisional application filed on one of the two days, and those 69 draw on 65 different provisionals. The 74 name more than 330 different inventors, and 16 different law firms are named in the powers of attorney of the 72 that have one; the largest, Kubota &amp; Basol, has 13. So the date is Apple’s, not one firm’s. Most of the full applications were filed between April and June 2026, near the end of the one year that 35 U.S.C. 119(e) allows for claiming a provisional.
+
+My reading is that Apple files provisional applications in the last days before the keynote on what it is about to show, working through the weekend when it has to. Filing before a public disclosure preserves the right to seek patents in countries that, unlike the United States, give an inventor no general grace period for the inventor’s own disclosure. Apple has not said this. It is an inference from dates that line up the same way two years running: Apple’s filings look as if it treats its keynote as the filing deadline.
+
+If your company will show a product at a conference, a launch event or a customer demonstration, consider filing at least a provisional application before the event, not after it. The United States gives an inventor one year after the inventor’s own public disclosure (35 U.S.C. 102(b)(1)(A)). The European Patent Office gives no comparable general grace period, China gives only a narrow one, and the rules elsewhere vary, so a disclosure made before filing can cost rights abroad for good.
+
+A provisional written in the last days before a launch protects only what it describes. A later application gets the provisional’s date only for what the provisional supports, so consider whether it describes what will actually be shown, in the detail the claims will need.
+
+If you draft or prosecute applications on machine learning hardware, three-dimensional environments or developer tools, treat the 74 Apple publications from those two days as prior art from June 2025 for what the earlier applications describe. A published application naming another inventor is prior art as of the date of an earlier application it is entitled to claim (35 U.S.C. 102(a)(2) and 102(d)).</description>
+  </item>
+  <item>
     <title>“Agent” titles more than doubled at eight big AI filers, and part of their apparent shift toward neural-network classes is codes added after publication</title>
     <link>https://burbagelaw.com/data/2026-12-04-agent-titles-double-class-codes-added.html</link>
     <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-04-agent-titles-double-class-codes-added.html</guid>
