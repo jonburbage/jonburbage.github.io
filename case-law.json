@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "tag": "Fed. Cir.",
+      "court": true,
+      "title": "A sensor, a processor and a corrective feed make an abstract feedback loop, even in a combustion system",
+      "cite": "General Electric Company and GE Vernova Inc. v. LPP Combustion, LLC, No. 2025-1821 (Fed. Cir. Dec. 11, 2026) (nonprecedential) (Prost, J., joined by Taranto, J.; Moore, C.J., dissenting in part), affirming No. 1:22-cv-00720-GBW (D. Del.)",
+      "summary": "LPP Combustion's U.S. Patent Nos. 7,435,080 and 7,934,924 claim systems for a combustion device in which a sensor reads a characteristic of the fuel or of the combustion, a processor compares the reading with an acceptable range, and a feed responds when the reading falls outside it, adding, as the district court read both claims, a combustion enhancer or retardant in an amount that depends on the fuel flow rate. The District of Delaware held the claims ineligible on General Electric's motion for judgment on the pleadings under Rule 12(c), and the Federal Circuit affirmed. Judge Prost's majority held the claims directed to \"the abstract idea of collecting, analyzing, and using data, here, a basic feedback loop,\" treated the combustion device as a limit on the field of use, and relied on the specification's own description of the sensors, the processor and the additive feed as conventional. It distinguished McRO and Thales Visionix, whose claims recited rules with specific characteristics or an unconventional use of sensors, and, answering the dissent, Ollnova, whose claims improved how a network communicated. Chief Judge Moore dissented on eligibility, writing that the focus of the claims is \"a concrete, physical-realm improvement\" and that fact questions should have precluded judgment on the pleadings.",
+      "takeaway": "Many claims to control systems and robots take this shape: read a condition, compare it with a target, act on the result. The majority treated \"for use with a combustion device\" as a field-of-use limit and the additive feed as a conventional part, and it called the reading of \"acceptable range\" that the district court adopted \"broad, and arguably circular,\" so the claim specified no conditions for the decision. My reading is that a machine learning controller claimed the same way would fare no better, because putting a trained model where the processor was changes the component and leaves the comparison as generic as before. When drafting claims to a learned controller or an autonomous system, consider reciting, at least in dependent claims, how the model reaches the decision and the specific physical change that follows, and tie the improvement the specification describes to that recited mechanism; LPP's specification did describe its benefits, and the majority held that the asserted improvement was, at its core, the abstract idea itself. The opinion is nonprecedential, but the Chief Judge's dissent gives a patentee facing a Rule 12(c) motion on a control claim an argument to make.",
+      "topics": [
+        "eligibility",
+        "litigation"
+      ]
+    },
     {
       "date": "2026-12-07",
       "tag": "Filings",

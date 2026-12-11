@@ -6,7 +6,7 @@
   <atom:link href="https://burbagelaw.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Developments in United States, European and Asian patent law affecting artificial intelligence and software inventions, each with what it changes for a company holding or seeking patents.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
     <title>“Agent” titles more than doubled at eight big AI filers, and part of their apparent shift toward neural-network classes is codes added after publication</title>
@@ -273,6 +273,18 @@ Across the eight companies, AI-related applications whose titles name an agent o
 Many of these filings are not in G06N at all. They are classified under natural language processing (G06F 40), computer vision (G06V) or speech (G10L) instead. Across the seven companies with at least 20 AI-related publications, G06N missed 419 of 949, or 44%. The gap runs from 37% for Alphabet to 71% for Meta and 77% for Apple.
 
 A landscape, freedom-to-operate or competitor-monitoring search that relies on G06N alone will miss a large share of the relevant art, and for some companies most of it. Add G06F 40, G06V and G10L, and search titles and claims for model and agent terms.</description>
+  </item>
+  <item>
+    <title>A sensor, a processor and a corrective feed make an abstract feedback loop, even in a combustion system</title>
+    <link>https://burbagelaw.com/entries/2026-12-11-sensor-processor-corrective-feed-make-abstract-feedb.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-12-11-sensor-processor-corrective-feed-make-abstract-feedb.html</guid>
+    <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Fed. Cir.</category>
+    <description>LPP Combustion's U.S. Patent Nos. 7,435,080 and 7,934,924 claim systems for a combustion device in which a sensor reads a characteristic of the fuel or of the combustion, a processor compares the reading with an acceptable range, and a feed responds when the reading falls outside it, adding, as the district court read both claims, a combustion enhancer or retardant in an amount that depends on the fuel flow rate. The District of Delaware held the claims ineligible on General Electric's motion for judgment on the pleadings under Rule 12(c), and the Federal Circuit affirmed. Judge Prost's majority held the claims directed to "the abstract idea of collecting, analyzing, and using data, here, a basic feedback loop," treated the combustion device as a limit on the field of use, and relied on the specification's own description of the sensors, the processor and the additive feed as conventional. It distinguished McRO and Thales Visionix, whose claims recited rules with specific characteristics or an unconventional use of sensors, and, answering the dissent, Ollnova, whose claims improved how a network communicated. Chief Judge Moore dissented on eligibility, writing that the focus of the claims is "a concrete, physical-realm improvement" and that fact questions should have precluded judgment on the pleadings.
+
+What it changes: Many claims to control systems and robots take this shape: read a condition, compare it with a target, act on the result. The majority treated "for use with a combustion device" as a field-of-use limit and the additive feed as a conventional part, and it called the reading of "acceptable range" that the district court adopted "broad, and arguably circular," so the claim specified no conditions for the decision. My reading is that a machine learning controller claimed the same way would fare no better, because putting a trained model where the processor was changes the component and leaves the comparison as generic as before. When drafting claims to a learned controller or an autonomous system, consider reciting, at least in dependent claims, how the model reaches the decision and the specific physical change that follows, and tie the improvement the specification describes to that recited mechanism; LPP's specification did describe its benefits, and the majority held that the asserted improvement was, at its core, the abstract idea itself. The opinion is nonprecedential, but the Chief Judge's dissent gives a patentee facing a Rule 12(c) motion on a control claim an argument to make.
+
+General Electric Company and GE Vernova Inc. v. LPP Combustion, LLC, No. 2025-1821 (Fed. Cir. Dec. 11, 2026) (nonprecedential) (Prost, J., joined by Taranto, J.; Moore, C.J., dissenting in part), affirming No. 1:22-cv-00720-GBW (D. Del.)</description>
   </item>
   <item>
     <title>Anthropic and OpenAI each filed a continuation on a patent family acquired from a startup, and Anthropic's new claim needs two training stages where its patent listed eight datasets</title>
@@ -861,18 +873,6 @@ United States Patent and Trademark Office, "USPTO extends the Artificial Intelli
 What it changes: Selling a product puts its inventions on sale even when no customer can see how they work, and this decision applies that rule to software running inside a sold device. A company that ships hardware with an embedded model, a firmware update or an on-device inference engine starts the one-year clock on every method that product performs, whether or not the code is encrypted or obfuscated. File before the first commercial shipment, including paid pilots, and treat the device release calendar as a filing calendar. The evidentiary holding matters to anyone defending against an old software patent: archived source code and dated builds of products sold before the critical date are admissible to show what the product did, so an engineering archive, the defendant's or a third party's, is a prior art source worth searching before paying a demand. The patent was governed by pre-America Invents Act law, but the court relied on Helsinn, which carries the same on-sale rule into the current statute.
 
 Definitive Holdings, LLC v. Powerteq LLC, No. 2024-1761 (Fed. Cir. Apr. 14, 2026) (precedential) (Cunningham, J., joined by Moore, C.J., and Dyk, J.), affirming summary judgment of the United States District Court for the District of Utah, No. 2:18-cv-00844-DBB (Barlow, J.), reported at 731 F. Supp. 3d 1243 (D. Utah 2024)</description>
-  </item>
-  <item>
-    <title>2026 EPO Guidelines add a dedicated treatment of artificial intelligence</title>
-    <link>https://burbagelaw.com/entries/2026-03-17-2026-epo-guidelines-add-dedicated-treatment-artifici.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-03-17-2026-epo-guidelines-add-dedicated-treatment-artifici.html</guid>
-    <pubDate>Tue, 17 Mar 2026 12:00:00 +0000</pubDate>
-    <category>EPO</category>
-    <description>The 2026 edition of the EPO Guidelines for Examination adds a new general section on the use of artificial intelligence and tightens the sufficiency-of-disclosure requirements for artificial intelligence inventions at F-III, 3. Applicants must disclose the mathematical methods and the training data in enough detail that a skilled person can reproduce the invention without undue burden, and must make the asserted technical effect credible on the face of the application.
-
-What it changes: The European disclosure standard is now stricter than the United States written-description practice most applicants file to. For a family headed to both offices, the training-data description and the technical-effect showing have to be in the priority document, because neither can be added later without a new matter objection.
-
-Guidelines for Examination in the EPO (2026 edition), General Part 5 “The use of artificial intelligence”; E-III, 10.1; F-III, 3</description>
   </item>
 </channel>
 </rss>
