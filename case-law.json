@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-14",
+      "tag": "Filings",
+      "court": false,
+      "title": "OpenAI claims a wearable in which one camera's image triggers a second camera, and leaves the trained model out of claim 1",
+      "cite": "United States Patent Application Publication No. 2026/0400285 A1, OpenAI OpCo, LLC, \"Content-Based Foveated Image Capture System,\" Application No. 19/702,946, filed June 9, 2026, published December 10, 2026, claiming the benefit of Provisional Application No. 63/820,613, filed June 9, 2025",
+      "summary": "OpenAI's application, published December 10, 2026, claims a wearable with two cameras whose fields of view overlap: the first camera captures an image, a processing system checks it against a triggering condition, and if the condition is met the second camera captures an image. Dependent claims make the device an earbud, keep the second camera inactive while the first captures, and give the second camera a narrower field of view with greater pixel density. A trained model first appears in dependent claim 6, as a model trained on images annotated with salience values. Independent claims 8 and 15, unlike claim 1, require a model that identifies the region of interest, and they add a round trip: the device sends a higher-resolution image of that region, or in claim 15 a smaller image of it, to a remote device, which returns a command that makes the device move, play audio or display something. The application was filed one year to the day after its provisional application and has not yet been examined.",
+      "takeaway": "Claim 1 is the part to study. It recites a housing, two cameras and a triggering condition and no model, so it reads on a two-camera wearable that triggers on a fixed rule as readily as on a learned one, and an eligibility objection aimed at the model has less to attach to, though an examiner could still call the step of analyzing an image against a condition a mental step. My expectation is that a claim this broad will be tested against art on devices that use one camera or sensor to wake another, and that claims 8 and 15, with the remote command, carry more of the family's value. When drafting for an artificial intelligence device, consider making at least one independent claim recite the hardware behavior the model makes possible, with the model in dependent claims or a separate independent claim, so the broadest claim does not depend on how the model is described; OpenAI's set does both.",
+      "topics": [
+        "filings",
+        "eligibility"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "tag": "Filings",
+      "court": false,
+      "title": "Anthropic's patent on a model that writes into a separate panel issued after one office action, while OpenAI's agent-to-agent patent took two and a half years and an eligibility fight",
+      "cite": "United States Patent No. 12,817,861 B1, Anthropic, PBC, \"Systems and Methods for an Artificial Intelligence Agent Generating Structured Objects,\" Application No. 19/565,399, filed March 12, 2026, claiming the benefit of Provisional Application No. 63/773,387, filed March 17, 2025, issued December 1, 2026; United States Patent No. 12,826,089 B2, OpenAI OpCo, LLC, \"Interactions Between Assistant-Type Agents,\" Application No. 18/678,808, filed May 30, 2024, published as No. 2025/0373574 A1 on December 4, 2025, issued December 8, 2026; file histories of both applications",
+      "summary": "Anthropic's claim 1 covers a language model whose output has a text part and a part holding one or more structured objects, an application programming interface on the server that converts the objects into scripts for rendering, display of the text in one section of the interface and the objects in a second, independent section, and a revision request that updates both. The only rejection, on May 22, 2026, was for anticipation by a 2019 publication on voice recognition in a social network; there was no eligibility rejection, and the examiner indicated that four dependent claims would be allowable. On June 26 Anthropic wrote the revision request from those claims into all three independent claims, and the claims were allowed on July 9, under four months after filing. OpenAI's application, filed May 30, 2024, drew final rejections in February and October 2025 and two requests for continued examination, and from February 2025 to March 2026 every rejection was under 35 U.S.C. \u00a7 101, as organizing human activity or, alternatively, mental processes, the examiner citing \"delegating tasks, granting permissions, coordinating responses.\" The issued claim recites a structured workspace channel, metadata marking the assistant's message as machine-generated, a filter that shows only such messages, and a summary and a reply generated from the recipient's context, and the reasons for allowance state that the claims recite patent-eligible subject matter. Each company filed a continuation before its patent issued.",
+      "takeaway": "The difference, as I read the two files, is what each claim described when it reached the examiner. Anthropic's claim described a path from the model's output to two parts of a screen, and the examiner treated it as a prior art question; OpenAI's earlier claims described an assistant gaining permission and completing a task for its user, which the examiner read as a description of what people do for one another. Different examiners in different art units handled the two files, so the comparison is suggestive rather than controlled. The claim OpenAI received has twelve steps, all of which must be met, and some are performed by the recipient's assistant, which may be run by a different party than the sender's. When drafting claims to agents that act for users, consider including in the first claim set claims that recite the messages, data structures and filters through which the agents act, with support for them in the specification, rather than relying on claims to the permission or delegation they carry out.",
+      "topics": [
+        "filings",
+        "eligibility"
+      ]
+    },
     {
       "date": "2026-12-11",
       "tag": "Fed. Cir.",
