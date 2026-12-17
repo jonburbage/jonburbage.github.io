@@ -6,7 +6,7 @@
   <atom:link href="https://burbagelaw.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Developments in United States, European and Asian patent law affecting artificial intelligence and software inventions, each with what it changes for a company holding or seeking patents.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
     <title>Most of Apple’s patent applications published this week trace to filings on the Friday and Sunday before its 2025 developer conference keynote</title>
@@ -303,6 +303,18 @@ Across the eight companies, AI-related applications whose titles name an agent o
 Many of these filings are not in G06N at all. They are classified under natural language processing (G06F 40), computer vision (G06V) or speech (G10L) instead. Across the seven companies with at least 20 AI-related publications, G06N missed 419 of 949, or 44%. The gap runs from 37% for Alphabet to 71% for Meta and 77% for Apple.
 
 A landscape, freedom-to-operate or competitor-monitoring search that relies on G06N alone will miss a large share of the relevant art, and for some companies most of it. Add G06F 40, G06V and G10L, and search titles and claims for model and agent terms.</description>
+  </item>
+  <item>
+    <title>Finding data across many servers with a hash function is an abstract idea at step one, and calling it an architecture does not help</title>
+    <link>https://burbagelaw.com/entries/2026-12-17-finding-data-across-many-servers-hash-function-abstr.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-12-17-finding-data-across-many-servers-hash-function-abstr.html</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Fed. Cir.</category>
+    <description>Kove asserted three patents on storing and retrieving data across a distributed computer network, and a jury found that Amazon Web Services infringed and awarded $525 million. The district court had ruled on a motion to dismiss that the claims were not directed to an abstract idea, step one of the eligibility test under 35 U.S.C. § 101, because it read them as a network architecture that improves on prior systems, and at summary judgment it held to that ruling as law of the case. The Federal Circuit reversed, in an opinion by Judge Prost, holding all three groups of claims directed to abstract ideas: claims that use a hash function to determine which server holds the location of a piece of data, claims in which a server without the answer redirects the client to one that has it, and claims that transfer records to another server when a performance limit is reached. The case returns to the district court for step two, whether the claims add an inventive concept, and if they survive there must be a new trial on damages, because Kove's expert said Kove would have bargained for 50 to 100 percent of the patents' value without showing how he reached the 50 percent floor, and that opinion should have been excluded. The court affirmed a ruling on the term "location" and vacated the construction of "non-hierarchical" for another look if the claims survive.
+
+What it changes: Much of the infrastructure behind artificial intelligence models performs the same general functions: it decides which machine holds the data, sends the request there, and moves work when a machine reaches a limit. This opinion is precedential, and it says that a label such as "architecture" does not help, because it can apply to the abstract idea itself, and that eligibility depends on what is claimed, not on everything the specification discloses. When drafting claims to retrieval, caching or model-serving systems, consider putting into the claim the specific change in how the servers operate that makes them work better; naming the algorithm that locates the data was not enough here. For contrast, one patent in Ollnova v. ecobee, decided in June, passed step one because its claim set separate intervals for polling a sensor and for transmitting, and sent a reading only when it fell outside a set range; the comparison is mine, since the Kove opinion cites Ollnova on a different point. My reading is that Kove has a hard road at step two, because the court placed the hashing inside the abstract idea, and the abstract idea cannot supply the inventive concept, though the court gave no view on the outcome and step two can turn on facts. A damages expert who gives a range for the split has to say how he reached the bottom of it, not only why the top is plausible.
+
+Kove IO, Inc. v. Amazon Web Services, Inc., No. 2024-2350 (Fed. Cir. Dec. 17, 2026) (precedential) (Prost, J., joined by Kovner, J., of the Eastern District of New York, sitting by designation; Taranto, J., recused after argument), reversing in part, affirming in part, vacating in part and remanding No. 1:18-cv-08175 (N.D. Ill.) (Kennelly, J.)</description>
   </item>
   <item>
     <title>OpenAI claims a wearable in which one camera's image triggers a second camera, and leaves the trained model out of claim 1</title>
@@ -891,18 +903,6 @@ Ollnova Technologies Ltd. v. ecobee Technologies ULC, Nos. 2025-1045, 2025-1046 
 What it changes: The Federal Circuit's line between claims that improve computer functionality and claims that use a computer to improve a user's task stands without Supreme Court review, and the Court declined even after asking for a response. That line decides most claims to applied artificial intelligence, because a model that makes a business process faster or more accurate improves the task, not the computer, unless the claim recites what changes in the computing system. Draft accordingly: put the change to the system, such as the memory footprint, the data path, the training procedure or the hardware interaction, in the independent claim, and keep the user benefit in the specification. For enforcement, eligibility can erase a verdict of more than $200 million after trial, so a plaintiff's budget should assume a Section 101 appeal, and the claims chosen for trial should recite the technical mechanism. Any broader relief will have to come from Congress, where the eligibility bills remain pending.
 
 United Services Automobile Association v. PNC Bank N.A., No. 25-853 (U.S. May 18, 2026) (petition for a writ of certiorari denied; Alito, J., took no part), leaving in place United Services Automobile Association v. PNC Bank N.A., 139 F.4th 1332 (Fed. Cir. June 12, 2025), rehearing denied September 16, 2025</description>
-  </item>
-  <item>
-    <title>European Union delays its high-risk artificial intelligence obligations by sixteen months</title>
-    <link>https://burbagelaw.com/entries/2026-05-13-european-union-delays-high-risk-artificial-intellige.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/entries/2026-05-13-european-union-delays-high-risk-artificial-intellige.html</guid>
-    <pubDate>Wed, 13 May 2026 12:00:00 +0000</pubDate>
-    <category>EU Policy</category>
-    <description>Obligations for stand-alone high-risk artificial intelligence systems listed in Annex III move from 2 August 2026 to 2 December 2027. Obligations for artificial intelligence embedded in regulated products under Annex I move from 2 August 2027 to 2 August 2028. The core transparency obligations under Article 50 still take effect on 2 August 2026, with a watermarking grace period for existing systems running to 2 December 2026. The Article 5 prohibitions were expanded, and the deadline for Member States to establish regulatory sandboxes moved to 2 August 2027.
-
-What it changes: This is a compliance timetable rather than a patent rule, and it still moves filing dates. A client who was holding a European launch until the high-risk obligations landed now has sixteen more months of roadmap. Filings have to be on file covering what ships, so the launch date moving moves the filing plan with it.
-
-Digital AI Omnibus — provisional political agreement 6 May 2026, confirmed by Member State representatives 13 May 2026, amending Regulation (EU) 2024/1689 (the Artificial Intelligence Act)</description>
   </item>
 </channel>
 </rss>

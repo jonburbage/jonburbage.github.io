@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "tag": "Fed. Cir.",
+      "court": true,
+      "title": "Finding data across many servers with a hash function is an abstract idea at step one, and calling it an architecture does not help",
+      "cite": "Kove IO, Inc. v. Amazon Web Services, Inc., No. 2024-2350 (Fed. Cir. Dec. 17, 2026) (precedential) (Prost, J., joined by Kovner, J., of the Eastern District of New York, sitting by designation; Taranto, J., recused after argument), reversing in part, affirming in part, vacating in part and remanding No. 1:18-cv-08175 (N.D. Ill.) (Kennelly, J.)",
+      "summary": "Kove asserted three patents on storing and retrieving data across a distributed computer network, and a jury found that Amazon Web Services infringed and awarded $525 million. The district court had ruled on a motion to dismiss that the claims were not directed to an abstract idea, step one of the eligibility test under 35 U.S.C. \u00a7 101, because it read them as a network architecture that improves on prior systems, and at summary judgment it held to that ruling as law of the case. The Federal Circuit reversed, in an opinion by Judge Prost, holding all three groups of claims directed to abstract ideas: claims that use a hash function to determine which server holds the location of a piece of data, claims in which a server without the answer redirects the client to one that has it, and claims that transfer records to another server when a performance limit is reached. The case returns to the district court for step two, whether the claims add an inventive concept, and if they survive there must be a new trial on damages, because Kove's expert said Kove would have bargained for 50 to 100 percent of the patents' value without showing how he reached the 50 percent floor, and that opinion should have been excluded. The court affirmed a ruling on the term \"location\" and vacated the construction of \"non-hierarchical\" for another look if the claims survive.",
+      "takeaway": "Much of the infrastructure behind artificial intelligence models performs the same general functions: it decides which machine holds the data, sends the request there, and moves work when a machine reaches a limit. This opinion is precedential, and it says that a label such as \"architecture\" does not help, because it can apply to the abstract idea itself, and that eligibility depends on what is claimed, not on everything the specification discloses. When drafting claims to retrieval, caching or model-serving systems, consider putting into the claim the specific change in how the servers operate that makes them work better; naming the algorithm that locates the data was not enough here. For contrast, one patent in Ollnova v. ecobee, decided in June, passed step one because its claim set separate intervals for polling a sensor and for transmitting, and sent a reading only when it fell outside a set range; the comparison is mine, since the Kove opinion cites Ollnova on a different point. My reading is that Kove has a hard road at step two, because the court placed the hashing inside the abstract idea, and the abstract idea cannot supply the inventive concept, though the court gave no view on the outcome and step two can turn on facts. A damages expert who gives a range for the split has to say how he reached the bottom of it, not only why the top is plausible.",
+      "topics": [
+        "eligibility",
+        "litigation"
+      ]
+    },
     {
       "date": "2026-12-14",
       "tag": "Filings",
