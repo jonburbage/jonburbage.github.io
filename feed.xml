@@ -9,6 +9,34 @@
   <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
+    <title>The machine-learning share we reported at 5.2% in November now measures 5.6%, because classification codes were added after publication</title>
+    <link>https://burbagelaw.com/data/2026-12-18-machine-learning-share-recounted.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-18-machine-learning-share-recounted.html</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Data</category>
+    <description>Weekly counts of published U.S. utility applications carrying a G06N (machine learning) classification against all utility publications, October 2024 to December 2026, recounted December 18, 2026 and compared with our earlier counts of the same weeks.
+
+For the 13 weeks to December 10, 2026, 5.4% of published U.S. utility applications carried a G06N code, the classification for machine learning and neural networks: 6,892 of 128,193. A year earlier the share was 4.6% (4,233 of 92,684). Machine-learning publications grew 63% while all utility publications grew 38%.
+
+The more useful finding is about the count itself. On November 6 we reported a share of 5.2% for the 13 weeks to November 5. Counted again today, the same weeks show 5.6%. No publications were added to those weeks; the total is still 121,056. What changed is that 490 more of them now carry a G06N code.
+
+Our weekly script records each week's count within about a week of publication. Recounted today, the weeks published from October 22 to November 26 hold 3% to 13% more G06N applications than they did at first count. The weeks of December 3 and December 10 have barely moved. October 15 rose 65%, from a first count of 299 taken on the day that week published.
+
+This week shows the effect at its sharpest. As first counted today, December 17 has 218 G06N applications of 7,577, or 2.9%, the lowest week in the series. I have left it out of the 13-week figures. My expectation is that it will rise as October 15 did, and I would not read it as a drop.
+
+For four weeks we pulled every G06N record both on November 6 and today: September 10, 17 and 24 and October 29. Across those weeks no record lost its G06N code and 274 gained one. About a quarter of the records that already had one gained more codes, most of them in the September 24 and October 29 weeks. On October 29 the average G06N record carried 7.7 classification codes in November and 12.0 today.
+
+One filer explains much of the change. Of the 174 records that gained a G06N code in the September 24 week, 140 are SoftBank Group's, part of the batch of Japanese-priority applications our October 15 edition traced. SoftBank now has 372 G06N publications that week, up from 232 in our November count, and the week's share has risen to 8.9%, the highest in the series. Without SoftBank that week is 5.7%. Over the 13 weeks to November 5, SoftBank accounts for 147 of the 490 added.
+
+The USPTO updates its master classification file for U.S. patent applications monthly, which shows that codes on published applications are expected to change. What the records add is how much changes in the first weeks and months. Older weeks move too: the October 2024 weeks gained 7.5% to 10% between November 6 and today, while the 13 year-earlier weeks we compare against rose less than 1% in total. My reading is that the codes on a record at publication are a first pass, and the full set arrives over the following weeks and months. The USPTO has not said so in anything I found. Google Patents still shows the earlier picture: for two applications that gained a G06N code after November 6, its pages showed no G06N code today, while for one that had G06N codes in November it showed them.
+
+First, our November edition needs a correction. We said the share was no higher than in May. Recounted, the 13 weeks to November 5 show 5.6%, slightly above the 5.5% of the 13 weeks to May 28. Set SoftBank aside and the same weeks show 5.2%, below May's 5.5%. So machine-learning publications outside SoftBank have not gained share since May; with SoftBank they have.
+
+Second, treat any count by class of the last three months of publications, ours included, as a floor. Comparing fresh weeks with largely settled weeks from a year earlier understates growth. If a budget memo or board report relies on recent counts of publications by class, consider asking when the weeks were counted.
+
+Third, searching. When performing a search, search by class, not by keywords alone, and for machine-learning applications published in the last three months, add keyword queries to the class search, because some of them do not yet carry the G06N codes they will have later, and in the two we checked, Google Patents did not show the codes the USPTO had added.</description>
+  </item>
+  <item>
     <title>Most of Apple’s patent applications published this week trace to filings on the Friday and Sunday before its 2025 developer conference keynote</title>
     <link>https://burbagelaw.com/data/2026-12-11-apple-files-before-its-keynote.html</link>
     <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-11-apple-files-before-its-keynote.html</guid>
@@ -285,24 +313,6 @@ Title searches will not find most of SoftBank Group’s work, because 518 of the
 Date these references correctly. A published application is prior art as of its effective filing date (35 U.S.C. 102(a)(2)), and for subject matter described in a foreign priority application that is the foreign filing date (35 U.S.C. 102(d)). For most of these, that is February or March 2025, not 2026. If you filed an AI application after early 2025, several hundred newly published references from one applicant may bear on it. Update the novelty search before the first Office action, and disclose anything material.
 
 Expect more. SoftBank Group publishes far more applications in Japan than it has brought to the United States, and any Japanese application it carries over within 12 months of filing will appear here about 18 months after the Japanese date.</description>
-  </item>
-  <item>
-    <title>Big-company AI patent publications rose sharply this summer, and the usual AI class misses 44% of them</title>
-    <link>https://burbagelaw.com/data/2026-10-13-who-is-filing-ai-patent-applications.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/data/2026-10-13-who-is-filing-ai-patent-applications.html</guid>
-    <pubDate>Tue, 13 Oct 2026 12:00:00 +0000</pubDate>
-    <category>Data</category>
-    <description>Published U.S. applications from eight of the largest AI companies, July 16 to October 8, 2026, compared with the same weeks of 2025.
-
-Alphabet published 350 AI-related patent applications in the 13 weekly publication dates ending October 8, 2026, up from 221 in the same weeks of 2025. Nvidia went from 128 to 226. Microsoft rose more slowly, from 193 to 213. OpenAI went from 10 to 24, from a small base.
-
-Publications classified in G06N, the classification most people mean by “AI patents,” rose from 3,868 to 6,017 over the same weeks, an increase of 56%. All published utility applications rose 28%, from 90,195 to 115,085, so G06N’s share of everything published rose from 4.3% to 5.2%.
-
-Across the eight companies, AI-related applications whose titles name an agent or an agentic system rose from 14 to 47. Alphabet went from 3 to 17, Microsoft from 2 to 16 and Nvidia from 1 to 10. The median gap between effective filing date and publication for these 47 was 18 months, so most were filed in early 2025.
-
-Many of these filings are not in G06N at all. They are classified under natural language processing (G06F 40), computer vision (G06V) or speech (G10L) instead. Across the seven companies with at least 20 AI-related publications, G06N missed 419 of 949, or 44%. The gap runs from 37% for Alphabet to 71% for Meta and 77% for Apple.
-
-A landscape, freedom-to-operate or competitor-monitoring search that relies on G06N alone will miss a large share of the relevant art, and for some companies most of it. Add G06F 40, G06V and G10L, and search titles and claims for model and agent terms.</description>
   </item>
   <item>
     <title>Finding data across many servers with a hash function is an abstract idea at step one, and calling it an architecture does not help</title>
