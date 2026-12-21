@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-21",
+      "tag": "Filings",
+      "court": false,
+      "title": "OpenAI's continuation claims answering another app's query from the user's account context while the app's server never receives that context",
+      "cite": "United States Patent Application Publication No. 2026/0407938 A1, OpenAI OpCo, LLC, \"Seamless Consumer Integration of Access to a Generative Response Engine,\" Application No. 19/701,192, filed June 8, 2026, published December 17, 2026, a continuation of Application No. 19/240,026, filed June 17, 2025, now United States Patent No. 12,706,918",
+      "summary": "Claim 1 covers a method in which an application receives a query, obtains from the user's device credential information that represents an identity tied to an account of a generative response engine, without the application receiving the account's underlying identity information, and sends the query and the credential through a company application programming interface to the engine. The engine answers using the account's context information without disclosing that context to a server associated with the application. Dependent claims define the context as prior messages, prior responses or stored memories, allow it to include uploaded documents, tie the programming interface to a developer account separate from the user's account, draw a one-time-use token from the device's secure element, and add a personalization state that can hold summaries of past conversation threads and a searchable index of them. The specification gives ChatGPT as its example of a generative response engine. The parent application, filed June 17, 2025, is now Patent No. 12,706,918, but its claims as last amended are directed to rate-limiting entitlements managed without revealing the user's identity, so the claims to borrowing the account's context are new to this continuation.",
+      "takeaway": "My read is that OpenAI is claiming distribution rather than model technique: the account, its context, and the plumbing that lets another company's app borrow them. The requirement that the app's server never receives the context is one of the limitations that keep claim 1 narrower than it first reads, because an integration that passes conversation history to the app's own server would fall outside it. For anyone drafting claims on an assistant built into someone else's product, the claim is a useful model of writing the privacy boundary, which server receives what and which does not, into the independent claim, though a negative limitation like this one can be hard to prove against an accused system without discovery. The parent drew only an obviousness rejection and no eligibility rejection, which to me suggests that an examiner reads a claim built this way as a concrete arrangement of systems.",
+      "topics": [
+        "filings"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "Filings",
+      "court": false,
+      "title": "Nvidia claims inference from weights shared across parts of a network plus part-specific weights, and its method claim never mentions experts",
+      "cite": "United States Patent Application Publication No. 2026/0406083 A1, NVIDIA Corporation, \"Generating Mixture-of-Experts Neural Networks,\" Application No. 19/383,394, filed November 7, 2025, published December 17, 2026, a continuation of International Application No. PCT/CN2025/101429, filed June 17, 2025",
+      "summary": "Claim 1 is written to one or more processors comprising circuitry to perform inferencing based on weights specific to a first portion of a neural network and on second weights stored to be used by two or more second portions, where the network is a \"recoupled\" network made of those portions. Dependent claims bring in the mixture of experts: one expert uses base weights while the others add expert-specific difference weights to those base weights, and the experts are selectable by a router network. Independent claim 10 drops the mixture-of-experts vocabulary entirely and claims inferencing with a network in which each of a plurality of layers has weights based on a weight shared by those layers and a weight corresponding to that layer. Its dependents store the layer-specific values as a sparse matrix or as two low-rank matrices, copy the shared weight from a feed-forward network, and generate the layer-specific weight by training while the shared weight stays constant.",
+      "takeaway": "Claim 10 is the one to watch. As written it requires no experts, no router and no sparsity, and although no examiner has yet looked at it, I expect it to be narrowed toward the structure of the dependent claims before anything issues. Writing claim 1 to processors with circuitry points that claim at the hardware and systems that run the model rather than at whoever trained it, which is where a chip company wants its claims to land. For a client drafting on model compression or efficient inference, the dependent claims are a useful checklist of the fallback positions worth describing in the specification at filing: how the differences are stored, which weights are held constant during training, and where the shared weight comes from.",
+      "topics": [
+        "filings"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "PTAB",
+      "court": false,
+      "title": "The Director made it precedential that a district court's stay plus a Sotera stipulation weighs strongly against discretionary denial of inter partes review",
+      "cite": "Google LLC v. Nobots LLC, IPR2026-00429, Paper 13 (Director Dec. 15, 2026) (Squires, Director) (precedential), Decision Denying Patent Owner's Request for Discretionary Denial, U.S. Patent No. 11,810,014 B2; applying Magnolia Med. Tech., Inc. v. Kurin, IPR2026-00097, Paper 17 (Director May 14, 2026) (precedential), and Sotera Wireless, Inc. v. Masimo Corp., IPR2020-01019, Paper 12 (Dec. 1, 2020) (precedential as to \u00a7 II.A)",
+      "summary": "Google petitioned for inter partes review of Nobots's Patent No. 11,810,014, and Nobots asked the Director to deny institution as a matter of discretion. The district court hearing the parallel case had stayed it pending the review, finding a \"substantial likelihood that [the] IPR will materially simplify [its] case,\" and Google had stipulated not to pursue in court the grounds in the petition or any grounds that reasonably could have been raised during the review. Director Squires held that the stipulation, in combination with the stay, weighs strongly against discretionary denial, rejected Nobots's argument that the stay rested on earlier reviews of different patents because those patents were in the same family, and denied the request, calling the case \"a straight-forward example of the Board functioning as the litigation alternative Congress intended.\" The decision does not institute review; the petition goes forward on its merits, and the Office designated the decision precedential the day it issued.",
+      "takeaway": "For an accused infringer who has already won a stay, the decision makes the path plain: a stay together with a Sotera stipulation weighs strongly against discretionary denial, leaving the petition to be decided on its merits. For any patent owner in litigation, including owners of artificial intelligence patents, opposing a stay motion now matters at the Office too, because a stay paired with a stipulation is likely to carry the petition past discretionary denial. The stipulation is a real concession by the petitioner, and my read is that the Director's closing invitation to district judges to \"similarly engage us\" is a request for more stays like this one.",
+      "topics": [
+        "litigation"
+      ]
+    },
     {
       "date": "2026-12-17",
       "tag": "Fed. Cir.",
