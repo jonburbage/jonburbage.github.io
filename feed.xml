@@ -9,6 +9,32 @@
   <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0000</lastBuildDate>
   <image><url>https://burbagelaw.com/og-card.png</url><title>Burbage Law — Developments</title><link>https://burbagelaw.com/updates.html</link></image>
   <item>
+    <title>Nearly six in ten big-company AI patent applications have an examiner 18 months after filing, and almost all have one by two years</title>
+    <link>https://burbagelaw.com/data/2026-12-25-ai-applications-examiner-at-18-months.html</link>
+    <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-25-ai-applications-examiner-at-18-months.html</guid>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Data</category>
+    <description>Examiner status on December 25, 2026 of 2,345 AI-related applications published by eight large AI filers, by months since U.S. filing, and what happened in six weeks to the 735 we found waiting for an examiner in November.
+
+Today I checked the examiner on every AI-related application that one of the eight companies this series follows published from August 20 to December 24, 2026 or from October 2 to December 25, 2025: 2,345 applications. Sorted by time since U.S. filing, the pattern is plain. Of the applications filed 15 to 18 months ago, 61% have no examiner. Of those filed 18 to 21 months ago, 41% have none, and of those filed 21 to 24 months ago, 20%. Past 24 months, 7 of 391 are still waiting.
+
+The filing route changes this less than its publication timing suggests. Continuations publish about four months after filing, but they wait in the same line as first filings: 18 to 24 months after their own filing dates, 37% of continuations and 37% of first filings have no examiner. National stage applications, counted from their 371(c) date, show 23%, from a smaller group of 57.
+
+Edition 6 counted 735 of these companies' AI-related applications, published August 20 to November 12, 2026, that had no examiner on November 13. By December 25, 45 of them had one and 690 were still waiting. None of the applications that had an examiner in November has lost it. Age decided who moved: of the 158 filed 18 months or more before November 13, 29 gained an examiner (18%); of the 577 filed later, 16 did (3%). Continuations moved least, 9 of 394. Three of the 45 already show a first office action mailed and one an action counted but not yet mailed; the other 41 are listed as ready for examination.
+
+The newest publications look the same as November's. Of the 1,132 AI-related applications these companies published in the 13 weeks from October 1 to December 24, 2026, 803 (71%) had no examiner today, the same share edition 6 found on November 13 for the 13 weeks ending November 12.
+
+One figure looks like a finding and is not. The same companies' 765 AI-related applications published October 2 to December 25, 2025 have 170 (22%) without an examiner today. Within that group, half of the continuations are still waiting (125 of 250), against 9% of the first filings (44 of 478). Read alone, that suggests the Office sets continuations aside.
+
+I checked whether it does. Counted from their own filing dates, last year's continuations are young: their median age today is 17.6 months, against 30.4 months for the first filings published in the same weeks, because a continuation usually publishes within about four months of its own filing date, while a first filing publishes 18 months from its earliest priority date. Matched by age, as in the 18-to-24-month comparison above, the two routes wait about the same. My reading is that age, counted from each application's own filing date, explains nearly all of the difference, and that a continuation gets no head start in the queue because its parent was examined.
+
+The chart is a snapshot of applications of different ages on one day, not one group followed through time, and the oldest applications reached 18 months in 2025, when the queue may have moved at a different pace. The USPTO reports an average of 20.5 months from filing to a first office action in fiscal year 2026, across all fields, against its goal of 20.2. The midpoint of the wait for an examiner here, about 17 months, comes before that average, as it should.
+
+For these applications, publication says little about when examination begins. An AI application filed now, if these companies' recent experience holds, is more likely than not to be waiting for an examiner 15 months from now and likely to have one by two years. Consider placing the cost of responding to the first office action in the budget for late in the second year or early in the third year after filing, and for a continuation, counting from the continuation’s own filing date, not the year it publishes.
+
+Continuations are sometimes filed on the expectation that they will move quickly because the parent has been examined. These figures do not support that expectation. If the business needs a continuation decided within about a year, consider requesting prioritized examination under 37 C.F.R. 1.102(e) when it is filed. The USPTO's goal for those applications is a final disposition within twelve months, on average, of granting prioritized status. It carries an added fee, limits the application to four independent and 30 total claims, with no multiple dependent claims, and ends if an extension of time is requested. Without it, a continuation waits in the same line as everything else.</description>
+  </item>
+  <item>
     <title>The machine-learning share we reported at 5.2% in November now measures 5.6%, because classification codes were added after publication</title>
     <link>https://burbagelaw.com/data/2026-12-18-machine-learning-share-recounted.html</link>
     <guid isPermaLink="true">https://burbagelaw.com/data/2026-12-18-machine-learning-share-recounted.html</guid>
@@ -273,46 +299,6 @@ If your company files on AI agents, treat these 47 as references dated early 202
 Consider whether you should rely on clearance or novelty searches run on agent technology today. These publications reach only priority dates through about April 2025. Whatever these companies filed on agents after that has not yet reached its 18-month publication date, unless they asked for early publication.
 
 When performing a search, search by class, not by keywords alone. Most of the growth is in G06N 3, the neural-network class. A search limited to language processing (G06F 40), or to titles that say “language model,” will miss most of what these companies are publishing.</description>
-  </item>
-  <item>
-    <title>SoftBank Group went from no AI-related U.S. patent publications to more than any other applicant</title>
-    <link>https://burbagelaw.com/data/2026-10-15-top-25-ai-patent-applicants.html</link>
-    <guid isPermaLink="true">https://burbagelaw.com/data/2026-10-15-top-25-ai-patent-applicants.html</guid>
-    <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
-    <category>Data</category>
-    <description>AI-related published U.S. applications by first-named applicant, the 13 weekly publication dates from July 23 to October 15, 2026, compared with the same weeks of 2025, and where SoftBank Group's applications came from.
-
-SoftBank Group Corp. was the first-named applicant on 566 AI-related U.S. patent applications published in the 13 weeks ending October 15, 2026, more than any other applicant. Alphabet was second with 347. In the same weeks of 2025, SoftBank Group published one U.S. application, and it was not AI-related.
-
-The jump is real, and it has a plain cause. Most of the 566 are U.S. versions of applications SoftBank Group filed in Japan in February and March 2025. SoftBank Group filed them in the United States a year later, and they published together about 18 months after the Japanese filings.
-
-Only four of the eight companies tracked in edition 1 made the top 25: Alphabet, Nvidia, Microsoft and Apple. The other 21 places went to companies such as Samsung Electronics, NEC, Dell, Qualcomm and IBM, along with banks and carmakers. The top 25 together account for 3,492 of the 12,030 AI-related publications in the window, or 29%.
-
-Five applicants are in this year’s top 25 that were not in last year’s: SoftBank Group, Oracle (42 to 88), Ericsson (19 to 84), Kia (36 to 65) and Sony Group Corporation (25 to 61). Oracle and Sony Group more than doubled. So did Beijing Zitiao Network Technology, a ByteDance company, which rose from 47 to 120 and into the top 10. NEC nearly doubled, from 113 to 222.
-
-None of the other large rises looks like SoftBank Group’s. For Oracle, Ericsson, Sony Group and Beijing Zitiao, no more than 40% of their AI-related publications in the window came in their three busiest weeks, compared with 94% for SoftBank Group. Ericsson’s rise starts from a small base of 19.
-
-Five of the top 25 published fewer than a year earlier: IBM (134 to 121), Bank of America (93 to 90), Canon (79 to 68), Bosch (80 to 67) and Capital One (73 to 66). Toyota, Intel, Fujitsu, Maplebear and Digital Global Systems dropped out of the top 25.
-
-They arrived in bursts: 364 on September 24, 107 on August 27 and 60 on September 17, or 531 of the 566 in three weeks. 518 carry the one-word title “System.” G06N classifications appear on 340 of them.
-
-The timing comes from the Japanese filings. Under the Paris Convention, an applicant that files first in Japan has 12 months to file in the United States and keep the Japanese filing date as its priority date (35 U.S.C. 119). Of the 566, 481 claim priority to a Japanese application, and 453 of those Japanese applications were filed in February or March 2025. SoftBank Group used nearly the whole year: the median gap between the Japanese and U.S. filings was 359 days, and 534 of the 566 were filed in the United States in February or March 2026. All but 17 were filed directly in the United States rather than through the international (PCT) route. Of the 84 with no foreign priority claim, 79 claim the benefit of a U.S. provisional application filed in March 2025.
-
-The USPTO publishes an application about 18 months after its earliest priority date (35 U.S.C. 122(b)). The median here was 18.2 months, so every one of the 454 applications with a February or March 2025 priority date published between August 27 and September 24, 2026.
-
-Xsensus LLP, a patent firm based in Vienna, Virginia, is the attorney of record on 506 of the 566: its address is the correspondence address and the address in the power of attorney. Other firms appear as the correspondence address on the rest, among them Morgan, Lewis &amp; Bockius on 23, SOEI USA on 19 and Banner &amp; Witcoff on 11.
-
-The U.S. filings are a small part of a larger program. In Japan, SoftBank Group was the first-named applicant on 10,400 published applications in 2025 and 22,848 so far in 2026, more than any other applicant, according to the IP Force patent rankings. A report on WIPO’s generative AI patent data ranks SoftBank Group first in the world in that field and says the company has run a generative AI idea competition open to all group employees since 2023, filing patent applications on the best ideas. The U.S. records fit that account: the 566 name 463 different inventors, and Masayoshi Son is named on 25.
-
-Without SoftBank Group, AI-related publications rose 31%, from 8,740 to 11,464. With it, they rose 38%, to 12,030.
-
-Watch lists built on last year’s leaders are out of date. If they work in your space, add SoftBank Group, Oracle, Ericsson and Beijing Zitiao to competitor monitoring, and search affiliates’ names as well as the parent’s.
-
-Title searches will not find most of SoftBank Group’s work, because 518 of these applications are titled “System.” Screen by classification and read the claims.
-
-Date these references correctly. A published application is prior art as of its effective filing date (35 U.S.C. 102(a)(2)), and for subject matter described in a foreign priority application that is the foreign filing date (35 U.S.C. 102(d)). For most of these, that is February or March 2025, not 2026. If you filed an AI application after early 2025, several hundred newly published references from one applicant may bear on it. Update the novelty search before the first Office action, and disclose anything material.
-
-Expect more. SoftBank Group publishes far more applications in Japan than it has brought to the United States, and any Japanese application it carries over within 12 months of filing will appear here about 18 months after the Japanese date.</description>
   </item>
   <item>
     <title>OpenAI's continuation claims answering another app's query from the user's account context while the app's server never receives that context</title>
