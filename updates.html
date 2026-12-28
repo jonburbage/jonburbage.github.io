@@ -50,23 +50,47 @@
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="updates-meta">
-      <span>Last updated 2026-12-21</span>
-      <span>Showing the 12 most recent of 191</span>
+      <span>Last updated 2026-12-28</span>
+      <span>Showing the 12 most recent of 193</span>
       <span>United States, Europe &amp; Asia</span>
       <span><a href="https://burbagelaw.com/feed.xml">RSS feed</a></span>
     </div>
     <p class="data-callout"><span class="eyebrow">Original data</span> <a href="data/2026-12-25-ai-applications-examiner-at-18-months.html">Nearly six in ten big-company AI patent applications have an examiner 18 months after filing, and almost all have one by two years</a> <span class="data-callout-more">&middot; <a href="data/index.html">All data editions</a></span></p>
     <p class="data-callout"><span class="eyebrow">Reference</span> <a href="ai-eligibility.html">Federal Circuit decisions on artificial intelligence patent eligibility</a> <span class="data-callout-more">&middot; one table, kept current</span></p>
     <form class="dev-search dev-search-mini" role="search" action="archive.html" method="get">
-      <label class="sr" for="dev-q-mini">Search all 191 developments</label>
+      <label class="sr" for="dev-q-mini">Search all 193 developments</label>
       <div class="dev-qrow">
         <input id="dev-q-mini" name="q" type="search" autocomplete="off"
-          placeholder="Search all 191 developments: enablement, OpenAI, trade secret">
+          placeholder="Search all 193 developments: enablement, OpenAI, trade secret">
         <button class="btn" type="submit">Search</button>
       </div>
       <p class="mini-topics">Or browse by topic: <a href="archive.html?topic=eligibility">Eligibility of software and AI claims</a> &middot; <a href="archive.html?topic=disclosure">Written description, enablement and claim scope</a> &middot; <a href="archive.html?topic=prior-art">Prior art, public disclosure and obviousness</a> &middot; <a href="archive.html?topic=inventorship">Inventorship and AI-assisted invention</a> &middot; <a href="archive.html?topic=trade-secrets">Trade secrets and open release</a> &middot; <a href="archive.html?topic=copyright">Copyright and training data</a> &middot; <a href="archive.html?topic=filings">What the AI companies are filing</a> &middot; <a href="archive.html?topic=program">Running an in-house patent program</a> &middot; <a href="archive.html?topic=costs">Fees, term and prosecution statistics</a> &middot; <a href="archive.html?topic=regulation">AI regulation and policy</a> &middot; <a href="archive.html?topic=litigation">Litigation, damages and PTAB challenges</a></p>
     </form>
     <article class="entry">
+  <div class="stamp">
+    <span class="date">2026-12-28</span>
+    <span class="tag court">Fed. Cir.</span>
+  </div>
+  <div>
+    <h3><a class="entry-link" href="entries/2026-12-28-inventorship-measured-against-whole-claim-supplier-h.html">Inventorship is measured against the whole claim, and a supplier that hands over known materials is not a joint inventor</a></h3>
+    <p class="cite">The Green Pet Shop Enterprises, LLC v. Comfort Revolution, No. 2025-1780 (Fed. Cir. Dec. 22, 2026) (precedential) (Prost, J., joined by Hughes, J., and Pennell, J., of the Eastern District of Washington, sitting by designation), vacating and remanding summary judgment in No. 3:20-cv-02130 (D.N.J.) (Castner, J.)</p>
+    <p class="summary">The patent, No. 8,720,218, claims a pressure-activated cooling platform for animals. The district court held that the named inventor, Mr. Prendergast, was not the sole inventor because he had not invented the cooling composition, which it called the essential feature of the claimed invention; the gel compositions had come from a factory in China. The Federal Circuit vacated and remanded. It held that there is no legally recognizable or protected essential element, that an inventor need not have invented each, or even any, individual element of a claimed invention, and that sole inventorship must be judged against the claim as a whole. Applying the Pannu factors, it held that a reasonable jury could find the factory only supplied off-the-shelf compositions he had requested, like the salesman in Hess, while he found the pressure-activated feature in one sample, designed a covering layer and designed solutions to the gel problem, so the record did not require a reasonable jury to side with the accused infringer on a challenge the court called a heavy one, proved by clear and convincing evidence.</p>
+    <div class="takeaway"><b>What it changes</b>This matters for artificial intelligence work because the USPTO&#x27;s November 2025 revised guidance keeps the Pannu factors for exactly this situation: several people, some of whom only supplied parts. My reading is that the decision helps teams that build on components someone else provides, such as a vendor&#x27;s model, data set or hardware, because a supplier that hands over something known, without conceiving the claimed combination, stands where the factory stood here. Consider recording, when an invention is disclosed, who conceived the claimed combination and who only supplied known parts, since that record is what a court will measure against the whole claim. The decision also removes an argument accused infringers have used against single-inventor patents: that the inventor did not create the most important element.</div>
+  </div>
+</article>
+<article class="entry">
+  <div class="stamp">
+    <span class="date">2026-12-28</span>
+    <span class="tag">Filings</span>
+  </div>
+  <div>
+    <h3><a class="entry-link" href="entries/2026-12-28-openai-s-december-24-publications-claim-hardware-com.html">OpenAI&#x27;s December 24 publications claim hardware: a compute-in-memory accelerator for low-precision floating-point math and a data center built from motorized rack modules</a></h3>
+    <p class="cite">United States Patent Application Publication No. 2026/0414432 A1, OpenAI Opco, LLC, &quot;Floating Point Multiplications,&quot; filed August 26, 2026, published December 24, 2026, a continuation of Application No. 19/397,827, filed November 21, 2025, which claims the benefit of provisional applications filed November 22, 2024; and United States Patent Application Publication No. 2026/0417624 A1, OpenAI OpCo, LLC, &quot;Rapid Datacenter Deployment,&quot; filed June 24, 2025, published December 24, 2026</p>
+    <p class="summary">Claim 1 of the first application covers a hardware accelerator with a compute-in-memory macro that performs a vector matrix multiplication between activation values and weight values, in which column cells generate primitive products according to an arithmetic mode, a mantissa alignment block converts those products into an integer format, a sign block computes two&#x27;s complement and sign, and an adder tree accumulates the result. Dependent claims add memory cells with two bitcells so that one can be written while the other is used in the multiplication, a dequantization unit that converts the result into an output datatype, and an arithmetic mode that specifies the combination of activation and weight datatypes; the description works through FP8, FP6 and FP4 formats. Claim 1 of the second application covers a data center floor with a location-guidance apparatus, electrical and coolant couplings for modules of high-performance computing racks, motors that move the modules along the floor, and a controller that drives them to predefined locations.</p>
+    <div class="takeaway"><b>What it changes</b>My reading is that OpenAI is now claiming below the model, in the arithmetic circuit and in the building, ground usually staked by chip and infrastructure companies. The accelerator claim is narrower than its title: it requires the mantissa alignment into integer format, the sign block and the adder tree inside the compute-in-memory macro, so a design that accumulates without that conversion would fall outside it, and method claim 11 carries the same limits. The application claims the benefit of provisional applications filed in November 2024; whether that benefit holds depends on what those provisionals disclose. Companies building accelerators or modular data centers should consider counting OpenAI among the filers they clear against. When performing a search, search by class, not by keywords alone; these publications sit in G06F 17/16 and in H05K 7/1488, G06F 1/20 and H05K 7/20709, under titles that a keyword search for artificial intelligence would miss.</div>
+  </div>
+</article>
+<article class="entry">
   <div class="stamp">
     <span class="date">2026-12-21</span>
     <span class="tag">Filings</span>
@@ -184,30 +208,6 @@
     <p class="cite">United States Patent Application Publication No. 2026/0368481 A1, &quot;Neural Network Inferencing with Token Reuse,&quot; Application No. 19/212,512, filed May 19, 2025, NVIDIA Corporation, published November 19, 2026; NVIDIA Technical Blog, &quot;NVIDIA Dynamo, A Low-Latency Distributed Inference Framework for Scaling Reasoning AI Models,&quot; March 18, 2025; NVIDIA, &quot;NVIDIA Dynamo Open-Source Library Accelerates and Scales AI Reasoning Models,&quot; press release, March 18, 2025</p>
     <p class="summary">Claim 1 recites a processor with circuits that cause one or more large language models to perform inferencing for a prompt using previously used tokens identified for reuse &quot;based on a hash-based representation of the prompt and a hash-based representation of the one or more tokens.&quot; Claims 2 to 5 add routing: claim 2 selects a processing device that has access to the previously used tokens, claim 3 weighs that device&#x27;s capacity to store new tokens, claim 4 selects by comparing the hash of the prompt with the hash of the stored tokens, and claim 5 prefers the device with more tokens to reuse. Claim 6 covers requests from an agent application, and claim 7 reuses the tokens in the prefill phase. The Open Data Portal record lists no provisional, parent or foreign priority claim, so the effective filing date is May 19, 2025, and the application is docketed and waiting for examination. On March 18, 2025, two months before that date, Nvidia&#x27;s own blog post introducing Dynamo said its Smart Router &quot;hashes incoming requests&quot; and &quot;computes an overlap score between incoming requests and the KV cache blocks&quot; already active across the memory of the GPUs in the cluster, then routes each request to the most suitable worker.</p>
     <div class="takeaway"><b>What it changes</b>My read is that the March post is the closest prior art I found. Its routing description matches claims 2, 4 and 5 most closely, and because claim 1 is broader, whatever the post discloses about hashing and reuse counts against claim 1 too. In the United States the post falls inside the one-year grace period, but 35 U.S.C. 102(b)(1)(A) removes it as prior art only if the subject matter it discloses was the inventors&#x27; own, or was obtained from them, which the applicant would ordinarily show by a declaration under 37 C.F.R. 1.130 if the examiner relies on the post in a rejection. In Europe the post is ordinary prior art for any counterpart, because the European Patent Convention has no general grace period. Compare last week&#x27;s OpenAI filings, where the provisional went in the day before the announcement. If your engineering team publishes technical posts at launch, consider having an application on file before the post goes up; as this one shows, a post written to explain how a system works can be specific prior art against it.</div>
-  </div>
-</article>
-<article class="entry">
-  <div class="stamp">
-    <span class="date">2026-11-30</span>
-    <span class="tag">PTAB</span>
-  </div>
-  <div>
-    <h3><a class="entry-link" href="entries/2026-11-30-year-after-ex-parte-desjardins-board-reversed-about.html">A year after Ex parte Desjardins, the Board reversed about a third of eligibility rejections of AI claims, but the quarterly rate has fallen by about half from its peak</a></h3>
-    <p class="cite">Clint Mehall, &quot;One Year After Ex parte Desjardins at the PTAB: Did Squires&#x27; Power Move Have Any Impact?&quot;, IPWatchdog, November 29, 2026 (analysis of Patent Trial and Appeal Board ex parte appeal decisions from the USPTO Open Data Portal, October 18, 2025 to October 18, 2026, compared with the preceding year); Ex parte Desjardins, Appeals Review Panel decision (Sept. 26, 2025); Memorandum, &quot;Advance notice of change to the MPEP in light of Ex Parte Desjardins&quot; (Dec. 5, 2025)</p>
-    <p class="summary">An analysis published on IPWatchdog on November 29 counts the Board&#x27;s decisions on eligibility rejections of artificial intelligence claims in the year after the Appeals Review Panel&#x27;s decision in Ex parte Desjardins. The Board reversed 98 of 309 such rejections, 91 in full and 7 in part, about 31.7 percent, against 29 of 240, about 12.1 percent, in the year before; for eligibility rejections of other claims the rate rose only from 13.3 to 16.5 percent. Reversals resting on step 2A, prong two (whether the claim integrates the idea into a practical application) rose from 41 to 69 percent of the artificial intelligence reversals, and 52 of the 98 cited Desjardins. By quarter, the reversal rate peaked at 42.0 percent in the last quarter of 2025, fell to 36.0 and then 21.5 percent, and held at 21.8 percent in the third quarter of 2026. The figures are the author&#x27;s, not a USPTO release.</p>
-    <div class="takeaway"><b>What it changes</b>The year-long figure overstates today&#x27;s odds. A client deciding whether to appeal an eligibility rejection of an artificial intelligence claim now should hear something closer to one in five than one in three. Over the year, the increase came almost entirely from claims that improve how a model trains or operates (6 reversals to 44, per the article), which is where step 2A, prong two did the work. The author offers two possible reasons for the decline, neither shown by the data: examiners may have learned to write answers that engage with Desjardins, or panels may be reading it more narrowly. When the claim does recite a concrete improvement to training or inference, I would argue Desjardins in the response first, since the Office wrote it into MPEP 2106 on December 5, 2025, and keep the appeal for the cases where the examiner will not engage with it.</div>
-  </div>
-</article>
-<article class="entry">
-  <div class="stamp">
-    <span class="date">2026-11-30</span>
-    <span class="tag">USPTO</span>
-  </div>
-  <div>
-    <h3><a class="entry-link" href="entries/2026-11-30-december-4-uspto-s-patent-public-search-requires-sig.html">From December 4, the USPTO&#x27;s Patent Public Search requires a signed-in USPTO.gov account</a></h3>
-    <p class="cite">USPTO, news update, &quot;Patent Public Search to require registration for access beginning Dec. 4, 2026,&quot; November 23, 2026</p>
-    <p class="summary">The USPTO announced on November 23 that, beginning December 4, 2026, using Patent Public Search will require a USPTO.gov account, with existing users signing in through MyUSPTO. The Office describes the change as &quot;part of an agencywide initiative to further enhance protections of publicly available federal data.&quot;</p>
-    <div class="takeaway"><b>What it changes</b>Nothing about what can be searched changes, but every query will now run under a registered account. The practical step is to make sure everyone who uses Patent Public Search, including paralegals and any shared or scripted access, has a USPTO.gov account before December 4. The notice does not say what the Office keeps about searches; if that matters for searches on unreleased products, ask before assuming either way.</div>
   </div>
 </article>
     <p style="margin-top:30px"><a href="archive.html">Search every entry, back to 2021 &rarr;</a></p>

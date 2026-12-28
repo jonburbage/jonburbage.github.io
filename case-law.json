@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "note": "Developments in United States, European and Asian patent law affecting software and artificial intelligence inventions, together with the regulation and policy that shapes what clients can build and ship. Newest first.",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "tag": "Fed. Cir.",
+      "court": true,
+      "title": "Inventorship is measured against the whole claim, and a supplier that hands over known materials is not a joint inventor",
+      "cite": "The Green Pet Shop Enterprises, LLC v. Comfort Revolution, No. 2025-1780 (Fed. Cir. Dec. 22, 2026) (precedential) (Prost, J., joined by Hughes, J., and Pennell, J., of the Eastern District of Washington, sitting by designation), vacating and remanding summary judgment in No. 3:20-cv-02130 (D.N.J.) (Castner, J.)",
+      "summary": "The patent, No. 8,720,218, claims a pressure-activated cooling platform for animals. The district court held that the named inventor, Mr. Prendergast, was not the sole inventor because he had not invented the cooling composition, which it called the essential feature of the claimed invention; the gel compositions had come from a factory in China. The Federal Circuit vacated and remanded. It held that there is no legally recognizable or protected essential element, that an inventor need not have invented each, or even any, individual element of a claimed invention, and that sole inventorship must be judged against the claim as a whole. Applying the Pannu factors, it held that a reasonable jury could find the factory only supplied off-the-shelf compositions he had requested, like the salesman in Hess, while he found the pressure-activated feature in one sample, designed a covering layer and designed solutions to the gel problem, so the record did not require a reasonable jury to side with the accused infringer on a challenge the court called a heavy one, proved by clear and convincing evidence.",
+      "takeaway": "This matters for artificial intelligence work because the USPTO's November 2025 revised guidance keeps the Pannu factors for exactly this situation: several people, some of whom only supplied parts. My reading is that the decision helps teams that build on components someone else provides, such as a vendor's model, data set or hardware, because a supplier that hands over something known, without conceiving the claimed combination, stands where the factory stood here. Consider recording, when an invention is disclosed, who conceived the claimed combination and who only supplied known parts, since that record is what a court will measure against the whole claim. The decision also removes an argument accused infringers have used against single-inventor patents: that the inventor did not create the most important element.",
+      "topics": [
+        "inventorship",
+        "litigation"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "Filings",
+      "court": false,
+      "title": "OpenAI's December 24 publications claim hardware: a compute-in-memory accelerator for low-precision floating-point math and a data center built from motorized rack modules",
+      "cite": "United States Patent Application Publication No. 2026/0414432 A1, OpenAI Opco, LLC, \"Floating Point Multiplications,\" filed August 26, 2026, published December 24, 2026, a continuation of Application No. 19/397,827, filed November 21, 2025, which claims the benefit of provisional applications filed November 22, 2024; and United States Patent Application Publication No. 2026/0417624 A1, OpenAI OpCo, LLC, \"Rapid Datacenter Deployment,\" filed June 24, 2025, published December 24, 2026",
+      "summary": "Claim 1 of the first application covers a hardware accelerator with a compute-in-memory macro that performs a vector matrix multiplication between activation values and weight values, in which column cells generate primitive products according to an arithmetic mode, a mantissa alignment block converts those products into an integer format, a sign block computes two's complement and sign, and an adder tree accumulates the result. Dependent claims add memory cells with two bitcells so that one can be written while the other is used in the multiplication, a dequantization unit that converts the result into an output datatype, and an arithmetic mode that specifies the combination of activation and weight datatypes; the description works through FP8, FP6 and FP4 formats. Claim 1 of the second application covers a data center floor with a location-guidance apparatus, electrical and coolant couplings for modules of high-performance computing racks, motors that move the modules along the floor, and a controller that drives them to predefined locations.",
+      "takeaway": "My reading is that OpenAI is now claiming below the model, in the arithmetic circuit and in the building, ground usually staked by chip and infrastructure companies. The accelerator claim is narrower than its title: it requires the mantissa alignment into integer format, the sign block and the adder tree inside the compute-in-memory macro, so a design that accumulates without that conversion would fall outside it, and method claim 11 carries the same limits. The application claims the benefit of provisional applications filed in November 2024; whether that benefit holds depends on what those provisionals disclose. Companies building accelerators or modular data centers should consider counting OpenAI among the filers they clear against. When performing a search, search by class, not by keywords alone; these publications sit in G06F 17/16 and in H05K 7/1488, G06F 1/20 and H05K 7/20709, under titles that a keyword search for artificial intelligence would miss.",
+      "topics": [
+        "filings",
+        "prior-art"
+      ]
+    },
     {
       "date": "2026-12-21",
       "tag": "Filings",
